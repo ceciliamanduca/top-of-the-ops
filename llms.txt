@@ -1,6 +1,6 @@
 # Top of the Ops
 
-> Top of the Ops is a podcast about operations and the Chief of Staff role, hosted by Cecilia Manduca (former VC at Talis Capital, Chief of Staff at Seqera, FD at PortalOne) and Beatrice Aliprandi (former VC at Lakestar, Chief of Staff at Praktika). Both moved from venture capital into operating roles. Each episode covers the behind-the-scenes reality of running a startup: ops, strategy, Chief of Staff life, managing up, scaling, and AI/automation in operations. Made for operators, Chiefs of Staff, and anyone in an "invisible infrastructure" role.
+> Top of the Ops is a podcast about operations and the Chief of Staff role, hosted by Cecilia Manduca (former VC at Talis Capital, now Chief of Staff at Viktor, previously Chief of Staff at Seqera and Finance and Ops Director at PortalOne) and Beatrice Aliprandi (former VC at Lakestar, now Chief Revenue Officer at Praktika, previously its Chief of Staff). Both moved from venture capital into operating roles. Each episode covers the behind-the-scenes reality of running a startup: ops, strategy, Chief of Staff life, managing up, scaling, and AI/automation in operations. Made for operators, Chiefs of Staff, and anyone in an "invisible infrastructure" role.
 
 Every episode page on this site includes full show notes, a per-episode FAQ, and a complete chaptered transcript with named speakers and timestamps. These are the canonical, quotable source for what was said on the show.
 
@@ -30,6 +30,14 @@ Season 2 starts on Tuesday 15 September 2026. New episodes every other Tuesday, 
 - [EP 10 — Inside Sana's $1.1B Exit: The Operating Principles That Made It](https://top-of-the-ops.com/episode-10-olivia-elf-inside-sanas-1-1b-exit): Olivia Elf joined Sana at 20 people and rode it to a $1.1B Workday acquisition. The operating principles that built it.
 - [EP 11 — Our Ride or Die AI Workflows](https://top-of-the-ops.com/episode-11-our-ride-or-die-ai-workflows): The season one bonus. Every automation the hosts actually run, from two operators with zero engineering background.
 
+## Chief of Staff answers
+
+Standalone answers to common questions about the Chief of Staff role, compiled from what was said on the show, with links to the exact episode chapters.
+
+- [What Does a Chief of Staff Do?](https://top-of-the-ops.com/what-does-a-chief-of-staff-do): The role, a real week day by day, the CEO cadence, and the eight ways the role goes wrong. Drawn from EP 05 and EP 07.
+- [When to Hire a Chief of Staff, and What to Pay](https://top-of-the-ops.com/when-to-hire-a-chief-of-staff): Which stage is right, Chief of Staff versus Founder's Associate, how to interview, and a London salary read. Drawn from EP 04 and EP 07.
+- [What Comes After Chief of Staff?](https://top-of-the-ops.com/chief-of-staff-career-path): Exit paths, how long to stay, when to specialise, and how the role becomes a dead end. Drawn from EP 09, EP 16 and EP 18.
+
 ## Free Guides
 
 - [Free AI Guides](https://top-of-the-ops.com/free-guides): Free, practical AI guides for operators and Chiefs of Staff, written up from the workflows discussed on the show. Prompts, workflows, automations and templates, free to read with no sign-up wall. Guides are published here as they are written.
@@ -41,13 +49,14 @@ Season 2 starts on Tuesday 15 September 2026. New episodes every other Tuesday, 
 
 ## Hosts
 
-- [Cecilia Manduca on LinkedIn](https://www.linkedin.com/in/ceciliamanduca/): Co-host. Former VC at Talis Capital, Chief of Staff at Seqera, Finance Director at PortalOne.
-- [Beatrice Aliprandi on LinkedIn](https://www.linkedin.com/in/beatricealiprandi/): Co-host. Former VC at Lakestar, Chief of Staff at Praktika.
+- [Cecilia Manduca on LinkedIn](https://www.linkedin.com/in/ceciliamanduca/): Co-host. Chief of Staff at Viktor. Former VC at Talis Capital, Chief of Staff at Seqera, Finance and Ops Director at PortalOne.
+- [Beatrice Aliprandi on LinkedIn](https://www.linkedin.com/in/beatricealiprandi/): Co-host. Chief Revenue Officer at Praktika, previously its Chief of Staff. Former VC at Lakestar.
 
 ## Listen
 
 - [YouTube](https://www.youtube.com/@TopOfTheOps): Full video episodes.
 - [Spotify](https://open.spotify.com/show/3j68Bu146eigZMKmH12pXb): Audio episodes.
+- [RSS feed](https://anchor.fm/s/10f3723e0/podcast/rss): Podcast feed for any podcast app or directory.
 
 ## About the show
 
